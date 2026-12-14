@@ -67,7 +67,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .btn-outline:hover{background:#fff;border-color:var(--olive)}
 /* HOME */
 .home-hero{position:relative;min-height:470px;margin:0 0 0;background:#333d32;display:flex;align-items:center;color:#fff;isolation:isolate;overflow:hidden}
-.home-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,31,25,.88) 0%,rgba(27,34,28,.68) 43%,rgba(27,34,28,.06) 100%),var(--hero-image, url("https://upload.wikimedia.org/wikipedia/commons/0/05/Spiritual_wellness.jpg")) center 43%/cover;z-index:-1}
+.home-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,31,25,.88) 0%,rgba(27,34,28,.68) 43%,rgba(27,34,28,.06) 100%),var(--hero-image, url("https://www.pexels.com/photo/choir-singing-in-a-church-7520361/?utm_source=chatgpt.com")) center 43%/cover;z-index:-1}
 .hero-content{width:min(1180px,100%);padding:72px clamp(22px,6vw,78px);margin:0 auto}
 .hero-kicker{font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:#e2d1b2;font-weight:700;margin-bottom:20px}
 .home-hero h1{font:500 clamp(48px,6.3vw,82px)/.98 var(--serif);letter-spacing:-2.5px;max-width:620px;margin:0 0 18px}
