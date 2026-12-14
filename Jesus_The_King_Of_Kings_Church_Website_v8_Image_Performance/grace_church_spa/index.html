@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f4ef">
+  <meta name="description" content="Jesus the King of Kings — African church community in Kazinga, Bweyogerere, Uganda.">
+  <title>Jesus the King of Kings — Kazinga, Bweyogerere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>
+  <link rel="preconnect" href="https://thumb.wikimedia.org" crossorigin>
+  <link rel="preload" as="image" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Traditional_church_choir_performance_at_a_community_gathering_in_Uganda.jpg/960px-Traditional_church_choir_performance_at_a_community_gathering_in_Uganda.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/images/church-cross-logo.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="Jesus the King of Kings home">
+        <span class="brand-symbol cross-mark" aria-hidden="true"><img src="assets/images/church-cross-logo.png" alt=""></span>
+        <span class="brand-copy"><strong>Jesus the King</strong><small>OF KINGS</small></span>
+      </a>
+      <div class="nav-caption">YOUR CHURCH</div>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#home" data-route="home"><span class="nav-icon">⌂</span><span>Home</span></a>
+        <a href="#about" data-route="about"><span class="nav-icon">✳</span><span>Our Story</span></a>
+        <a href="#ministries" data-route="ministries"><span class="nav-icon">♧</span><span>Ministries</span></a>
+        <a href="#sermons" data-route="sermons"><span class="nav-icon">▹</span><span>Messages</span></a>
+        <a href="#watch" data-route="watch"><span class="nav-icon">▶</span><span>Watch</span></a>
+        <a href="#listen" data-route="listen"><span class="nav-icon">♫</span><span>Listen</span></a>
+        <a href="#bible" data-route="bible"><span class="nav-icon">✧</span><span>Daily Bible verse</span></a>
+        <a href="#prayer" data-route="prayer"><span class="nav-icon">♡</span><span>Prayer requests</span></a>
+        <a href="#events" data-route="events"><span class="nav-icon">▦</span><span>Events</span></a>
+      </nav>
+      <div class="nav-caption nav-caption-spaced">GET INVOLVED</div>
+      <nav class="nav" aria-label="Get involved">
+        <a href="#give" data-route="give"><span class="nav-icon">♡</span><span>Giving</span></a>
+        <a href="#contact" data-route="contact"><span class="nav-icon">↗</span><span>Contact</span></a>
+        <a href="#login" data-route="login"><span class="nav-icon">⚙</span><span>Admin sign in</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note"><span class="note-mark">✦</span><p>A place to worship, grow and belong.</p><a href="#contact" data-route="contact">Plan your visit <span>↗</span></a></div>
+        <div class="sidebar-foot">JESUS THE KING OF KINGS <span>•</span> WELCOME</div>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <div class="breadcrumb"><span>Jesus the King of Kings</span><i>/</i><strong id="currentPage">Home</strong></div>
+        <div class="top-actions">
+          <label class="search"><span>⌕</span><input id="siteSearch" type="search" placeholder="Search messages, events..." aria-label="Search website"></label>
+          <a class="top-visit" href="#contact" data-route="contact">Plan a visit <span>↗</span></a>
+        </div>
+      </header>
+      <div id="app-view" class="page-view" aria-live="polite"></div>
+    </main>
+  </div>
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
