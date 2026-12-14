@@ -303,7 +303,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .auth-form .btn,.admin-form .btn{justify-self:start}
 .auth-back{font-size:10px;text-decoration:none;color:var(--olive-dark);margin-top:25px}
 .auth-warning{font-size:9px;color:#99968c;line-height:1.7;margin-top:22px}
-.auth-photo{position:relative;min-height:650px;background:linear-gradient(0deg,#1e2b20a8,#1e2b2030),url("https://upload.wikimedia.org/wikipedia/commons/b/b3/Choir_in_church.jpg") center/cover;display:flex;align-items:end;padding:clamp(28px,5vw,65px);color:#fff}
+.auth-photo{position:relative;min-height:650px;background:linear-gradient(0deg,#1e2b20a8,#1e2b2030),url("https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Cathedral_of_St._Michael_and_St._Gudula_-_Choir_01.jpg/1280px-Cathedral_of_St._Michael_and_St._Gudula_-_Choir_01.jpg") center/cover;display:flex;align-items:end;padding:clamp(28px,5vw,65px);color:#fff}
 .auth-photo>div{font:500 clamp(35px,5vw,60px)/1.05 var(--serif);letter-spacing:-1px}
 .auth-photo em{color:#e3d0ad;font-weight:400}
 .splash-screen{min-height:calc(100vh - 70px);position:relative;isolation:isolate;display:flex;align-items:center;overflow:hidden;background:#28352a;color:#fff}
